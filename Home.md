@@ -14,8 +14,6 @@ SAMA ECOLE
 </td></tr>
 </table>
 
-![Photo de l'équipe](https://github.com/MoussaJoe/team4/blob/master/Team4Re.jpg)
-
 ## App description
 
 Il s'agit d'une application pour la gestion d'une école. Elle permettra la gestion des évaluations pédagogiques, la gestion des emploies du temps, la gestion de la comptabilité et sera utilisable pour les écoles bilingues (Français/Arabe ou Français/Anglais).
