@@ -17,3 +17,34 @@ SAMA ECOLE
 ## App description
 
 Il s'agit d'une application pour la gestion d'une école. Elle permettra la gestion des évaluations pédagogiques, la gestion des emploies du temps, la gestion de la comptabilité et sera utilisable pour les écoles bilingues (Français/Arabe ou Français/Anglais).
+
+## Calendar
+
+## Product Backlog
+
+## Architecture & Design
+
+## Process
+### Sprint 1
+* Sprint planning <br>
+* Scrum <br>
+* Spring rétrospective <br>
+
+### Sprint 2
+* Sprint planning <br>
+* Scrum <br>
+* Spring rétrospective <br>
+
+### Sprint 3
+* Sprint planning <br>
+* Scrum <br>
+* Spring rétrospective <br>
+
+### Sprint 4
+* Sprint planning <br>
+* Scrum <br>
+* Spring rétrospective <br>
+
+
+## Tools
+
