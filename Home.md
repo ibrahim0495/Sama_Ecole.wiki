@@ -47,4 +47,4 @@ Il s'agit d'une application pour la gestion d'une école. Elle permettra la gest
 
 
 ## Tools
-
+[Outils](https://github.com/ibrahim0495/Sama_Ecole/wiki/Outil)
