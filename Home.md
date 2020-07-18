@@ -29,21 +29,25 @@ Il s'agit d'une application pour la gestion d'une école. Elle permettra la gest
 * Sprint planning <br>
 * Scrum <br>
 * Spring rétrospective <br>
+[Rétrospective](https://github.com/ibrahim0495/Sama_Ecole/wiki/Sprint-1-R%C3%A9trospective)
 
 ### Sprint 2
 * Sprint planning <br>
 * Scrum <br>
 * Spring rétrospective <br>
+[Rétrospective](https://github.com/ibrahim0495/Sama_Ecole/wiki/Sprint-2-R%C3%A9trospective)
 
 ### Sprint 3
 * Sprint planning <br>
 * Scrum <br>
 * Spring rétrospective <br>
+[Rétrospective](https://github.com/ibrahim0495/Sama_Ecole/wiki/Sprint-3-R%C3%A9trospective)
 
 ### Sprint 4
 * Sprint planning <br>
 * Scrum <br>
 * Spring rétrospective <br>
+[Rétrospective ](https://github.com/ibrahim0495/Sama_Ecole/wiki/Sprint-4-R%C3%A9trospective)
 
 
 ## Tools
